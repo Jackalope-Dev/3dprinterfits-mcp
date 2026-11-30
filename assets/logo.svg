@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="3D Printer Fits">
+  <rect width="64" height="64" rx="14" fill="#F05A1A"/>
+  <path d="M17 11h30v8h-9l-3.5 12h-5L26 19h-9z" fill="#fff"/>
+  <path d="M20 43l8 8 16-16" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

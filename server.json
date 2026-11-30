@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Jackalope-Dev/3dprinterfits-mcp",
+  "title": "3D Printer Fits",
+  "description": "FDM 3D printer specs, parts sellers list as compatible (with evidence), filament temps, buy links.",
+  "repository": {
+    "url": "https://github.com/Jackalope-Dev/3dprinterfits-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://3dprinterfits.com/mcp",
+  "icons": [
+    {
+      "src": "https://3dprinterfits.com/logo-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "3dprinterfits-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Override the remote 3D Printer Fits MCP endpoint this package bridges to.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false,
+          "name": "THREEDPRINTERFITS_MCP_URL"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://3dprinterfits.com/api/mcp"
+    }
+  ]
+}
