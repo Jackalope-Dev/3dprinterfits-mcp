@@ -5,7 +5,7 @@
 <h1 align="center">3dprinterfits-mcp</h1>
 
 <p align="center">
-  <a href="https://allmcps.com/mcp/3d-printer-fits"><img src="https://allmcps.com/api/badge/3d-printer-fits?style=shield" alt="Listed on AllMCPs"></a>
+  <a href="https://allmcps.com/mcp/3d-printer-fits?verify=04aa8bd4-c85f-4470-b5b4-19d690d1cc11"><img src="https://allmcps.com/api/badge/3d-printer-fits" alt="AllMCPs Verified"></a>
   <a href="https://www.npmjs.com/package/3dprinterfits-mcp"><img src="https://img.shields.io/npm/v/3dprinterfits-mcp.svg" alt="npm version"></a>
   <a href="https://github.com/Jackalope-Dev/3dprinterfits-mcp/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/3dprinterfits-mcp.svg" alt="MIT license"></a>
 </p>
